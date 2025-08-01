@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mini Pokédex</title>
+  <link rel="shortcut icon" href="https://i.postimg.cc/fTLxX7wh/pikachu.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="pokedex">
+    <h2>📘 Mini Pokédex</h2>
+
+    <form id="formPokedex">
+      <label for="nome">Nome do Pokémon:</label>
+      <input type="text" id="nome" name="nomePokemon" placeholder="Ex: Pikachu, Charizard">
+
+      <label for="tipo">Tipo Elemental:</label>
+      <input type="text" id="tipo" name="tipo" placeholder="Ex: Elétrico, Fogo, Planta...">
+
+      <label for="ataque">Ataque Especial:</label>
+      <input type="text" id="ataque" name="ataque" placeholder="Ex: Raio do Trovão, Lança-chamas...">
+
+      <label for="regiao">Região de Origem:</label>
+      <input type="text" id="regiao" name="regiao" placeholder="Ex: Kanto, Johto, Galar...">
+
+      <label for="imagem">Imagem do Pokémon:</label>
+      <input type="file" id="imagem" name="imagem" accept="image/*">
+
+      <button class="botao" type="submit">Salvar na Pokédex</button>
+    </form>
+  </div>
+
+  <div class="ficha" id="fichaPokemon" style="display:none;">
+    <h2>📄 Ficha do Pokémon</h2>
+    <img id="imagemPreview" src="" alt="Imagem do Pokémon">
+    <div class="info" id="infoNome"></div>
+    <div class="info" id="infoTipo"></div>
+    <div class="info" id="infoAtaque"></div>
+    <div class="info" id="infoRegiao"></div>
+  </div>
+
+  <script src="main.js"></script>
+  
+</body>
+</html>
